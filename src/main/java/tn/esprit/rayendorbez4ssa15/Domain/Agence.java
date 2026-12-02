@@ -1,5 +1,7 @@
 package tn.esprit.rayendorbez4ssa15.Domain;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.*;
 import java.util.List;
@@ -14,6 +16,7 @@ public class Agence {
     private String ville;
     private String adresse;
     private String telephone;
+
     @OneToMany(mappedBy = "agence")
     List<Vehicule> vehicules;
     @OneToMany(mappedBy = "agence")

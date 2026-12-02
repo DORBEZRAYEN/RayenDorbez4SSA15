@@ -14,4 +14,14 @@ public interface IVehiculeService {
     void deleteVehicule(Long id);
 
     List<Vehicule> getAllVehicules();
+
+    Vehicule assignedVehicule(Vehicule vehicule, Long idagence);
+
+    Vehicule assignedVehiculeToEquipement(Long idequipement, Long idvehicule);
+
+    Vehicule addvehiculewithequipementassignedtoagence(Vehicule vehicule, Long idagence);
+
+    Vehicule unassignVehicule(Long idVehicule);
+
+    Vehicule unassignVehiculeFromEquipement(Long idequipement, Long idvehicule);
 }

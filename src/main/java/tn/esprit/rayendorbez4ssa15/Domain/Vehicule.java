@@ -1,5 +1,6 @@
 package tn.esprit.rayendorbez4ssa15.Domain;
 
+
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -22,7 +23,7 @@ public class Vehicule {
     private StatutVehicule statut;
     @ManyToOne
     Agence agence;
-    @ManyToMany
+    @ManyToMany(cascade = CascadeType.PERSIST)
     List<Equipement> equipements;
     @OneToMany(mappedBy = "vehicule")
     List<Reservation> reservations;
